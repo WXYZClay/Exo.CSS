@@ -1,0 +1,58 @@
+#main-article {
+    background-color: blueviolet;
+}
+
+#second-article {
+    background-color: coral;
+}
+
+#third-article {
+    background-color: lightseagreen;
+}
+
+.article {
+    margin: 50px;
+    text-align: center;
+    color: white;
+    padding: 25px;
+    border: 2px solid red;
+    border-radius: 10px;
+    width: 400px;
+}
+
+header {
+    background-color: rgb(107, 0, 139);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 35px;
+}
+
+nav ul {
+    display: flex;
+}
+
+li {
+    list-style-type: none;
+    margin: 35px;
+}
+a {
+    color: white;
+    text-decoration: none;
+}
+
+body {
+    margin: 0;
+}
+
+.text-xl {
+    font-size: 20px;
+}
+
+main {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 35px;
+}
